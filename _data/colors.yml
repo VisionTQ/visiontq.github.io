@@ -1,0 +1,101 @@
+# Color palette for the site.
+#
+# Every number here is one color. Change a hex value, rebuild the site,
+# then hard-refresh the browser (Ctrl+Shift+R) to see it.
+#
+# Any line you delete falls back to Chirpy's default dark color.
+# To try a different look later, copy the `ink:` block, rename the copy,
+# change some hex values, then point `active:` at the new name.
+
+active: ink
+
+palettes:
+  # Neutral charcoal background, cream text, gold accent.
+  # The background is nearly grey on purpose: it lets photos keep their
+  # own color, and it makes the gold the only warm thing on the page.
+  ink:
+    --main-bg: "#141518"
+    --card-bg: "#1a1c20"
+    --card-header-bg: "#1e2025"
+    --sidebar-bg: "#101114"
+    --topbar-bg: "rgb(20 21 24 / 70%)"
+    --menu-bg: "#1e2025"
+    --menu-border-color: "#2c2f35"
+    --mask-bg: "#2c2f35"
+
+    --text-color: "#d6d3cd"
+    --heading-color: "#f2efe9"
+    --text-muted-color: "#9a978f"
+    --text-muted-highlight-color: "#b9b5ac"
+    --label-color: "#b9b5ac"
+    --post-list-text-color: "#d6d3cd"
+    --blockquote-text-color: "#a8a49c"
+    --blockquote-border-color: "#33363c"
+    --btn-patinator-text-color: "#d6d3cd"
+
+    --link-color: "#e0a458"
+    --link-underline-color: "#6d5029"
+    --toc-highlight: "#e0a458"
+    --checkbox-checked-color: "#e0a458"
+    --site-title-color: "#b9b5ac"
+    --site-subtitle-color: "#9a978f"
+    --sidebar-active-color: "#f2efe9"
+    --sidebar-muted-color: "#9a978f"
+    --menu-active-color: "#efe6d6"
+
+    --sidebar-hover-bg: "#1d1f24"
+    --sidebar-btn-bg: "#1e2025"
+    --sidebar-btn-color: "#85827a"
+    --card-hover-bg: "#2c2f35"
+    --btn-paginator-hover-color: "#1d1f24"
+    --tag-hover: "#2c2f35"
+    --categories-hover-bg: "#2c2f35"
+    --categories-icon-hover-color: "#f2efe9"
+    --search-tag-bg: "#1e2025"
+    --menu-highlight-bg: "rgb(200 170 120 / 12%)"
+    --button-bg: "#1a1c20"
+
+    --main-border-color: "#26292e"
+    --sidebar-border-color: "#1c1e22"
+    --btn-border-color: "#2c2f35"
+    --tag-border: "#3a3d44"
+    --tag-shadow: "#1a1c20"
+    --dash-color: "#3a3d44"
+    --toc-popup-border-color: "#2c2f35"
+    --search-border-color: "#2c2f35"
+    --input-focus-border-color: "#5c6068"
+    --avatar-border-color: "rgb(215 210 200 / 85%)"
+    --categories-border: "rgb(154 151 143 / 35%)"
+
+    --highlight-bg-color: "#0f1013"
+    --language-border-color: "#26292e"
+    --code-color: "#c4c0b8"
+    --inline-code-bg: "rgb(224 164 88 / 10%)"
+    --code-header-text-color: "#85827a"
+    --code-header-muted-color: "#2c2f35"
+    --code-header-icon-color: "#7d5f34"
+    --highlighter-rouge-color: "#efe6d6"
+    --highlight-lineno-color: "#6f737a"
+    --filepath-text-color: "#c4c0b8"
+    --clipboard-checked-color: "#e0a458"
+
+    --tb-odd-bg: "#1a1c20"
+    --tb-even-bg: "#16181b"
+    --tb-border-color: "#26292e"
+    --timeline-color: "#33363c"
+    --timeline-node-bg: "#6f737a"
+    --timeline-year-dot-color: "#33363c"
+    --footnote-target-bg: "#5a3d12"
+    --kbd-bg-color: "#1e2025"
+    --kbd-text-color: "#d6d3cd"
+    --kbd-wrap-color: "#3a3d44"
+    --btn-share-color: "#85827a"
+    --btn-share-hover-color: "#d6d3cd"
+    --search-icon-color: "#6f737a"
+    --img-bg: "radial-gradient(circle, rgb(26 28 32) 0%, rgb(20 21 24) 100%)"
+    --shimmer-bg: "linear-gradient(90deg, rgb(255 255 255 / 0%) 0%, rgb(58 61 68 / 40%) 50%, rgb(255 255 255 / 0%) 100%)"
+    --card-shadow: "rgb(0 0 0 / 55%) 0 6px 18px 0, rgb(200 170 120 / 12%) 0 0 0 1px"
+    --prompt-text-color: "rgb(233 228 218 / 80%)"
+
+    --archive-row-edge: "#16181b"
+    --archive-row-mid: "#1d1f24"

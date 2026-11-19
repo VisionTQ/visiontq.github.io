@@ -1,6 +1,14 @@
 ---
 ---
 
+// Colors follow `theme_mode` in _config.yml. It is set to "dark", so only the
+// dark palette gets built (roughly half the CSS size).
+// If you ever set theme_mode to empty to get the light/dark toggle back,
+// delete this 3-line @use block so both palettes get built again.
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
 @use 'main
 {%- if jekyll.environment == 'production' -%}
   .bundle
@@ -8,6 +16,40 @@
 ';
 
 /* append your custom style below */
+
+// ============================================================
+// CUSTOM COLORS
+// ------------------------------------------------------------
+// All colors live in `_data/colors.yml`, currently the `ink` palette.
+// Nothing needs editing in this file to change a color.
+// ============================================================
+
+{% assign active_palette = site.data.colors.active %}
+{% assign palette = site.data.colors.palettes[active_palette] %}
+{% if palette %}
+:root[data-bs-theme='dark'] {
+{% for pair in palette %}
+  {{ pair[0] }}: {{ pair[1] }};
+{% endfor %}
+  // Chirpy hard-codes the code block background, so point it at the palette
+  .highlight,
+  .highlight .w {
+    background-color: var(--highlight-bg-color);
+  }
+
+  // Archive rows use a hard-coded grey gradient in the theme
+  #archives li:nth-child(odd) {
+    background-image: linear-gradient(
+      to left,
+      var(--archive-row-edge),
+      var(--archive-row-mid),
+      var(--archive-row-mid),
+      var(--archive-row-mid),
+      var(--archive-row-edge)
+    );
+  }
+}
+{% endif %}
 
 @font-face {
   font-family: 'Open Dyslexic';
@@ -60,4 +102,3 @@ h1, h2, h3, h4, h5, h6 {
     transition: stroke-dashoffset 0.2s;
   }
 }
-
