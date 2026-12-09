@@ -3,20 +3,99 @@ icon: fas fa-clapperboard
 order: 5
 title: Media
 ---
-# Movies
+# Watched Movies
 
-### Avengers Endgame
+### 21 Jump Street (2012)
 
-Tony Stark to Scott Lang when they talk about time travel:
+### 22 Jump Street (2014)
 
-> "In [layman's terms](https://www.merriam-webster.com/dictionary/layman's%20terms), it means you're not coming home."
+### Apex (2026)
+
+### Arrival
+
+### Avengers: Age of Ultron
+
+### Backrooms (2026)
+
+### Big Hero 6
+
+### Blade Runner 2049
+
+### Brave
+
+### Captain America: Civil War (2016)
+
+### Captain Marvel
+
+### Cherry (2021)
+
+### Cloverfield
+
+### Coco
+
+### Countdown
+
+### Disclosure Day (2026)
+
+### Don't Look Up
+
+### Evil Dead Burn
+
+### Evil Dead Rise
+
+### Finding Nemo
+
+### Gone Girl (2014)
+
+### How to Train Your Dragon
+
+### How to Train Your Dragon: The Hidden World
+
+### In the Grey
+
+### Independence Day
+
+### Independence Day: Resurgence (2016)
+
+### Interstellar
+
+### Into the Storm
+
+### Obsession (2026)
+
+### Pacific Rim
+
+### Passengers
+
+### Project Hail Mary
+
+### Ready Player One
+
+### Real Steel
+
+### Spider-Man: Homecoming
+
+### Spirited Away
+
+### The Covenant
+
+### The Odyssey
+
+### The Tomorrow War (2021)
 
 
-# TV Shows
+# Watched TV Shows
 
-### Daredevil - Memorable quotes
+### Agent Carter (2015)
 
-[He tends to use fancy terminology](/posts/fancy-terminology/)
+### Agents of S.H.I.E.L.D. (2013)
 
+### Daredevil (2015, partial)
 
-### FROM
+### From (2022)
+
+### Loki (2021)
+
+### The Last of Us (2023)
+
+### WandaVision (2021)
